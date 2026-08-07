@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using this metadata."
+type: software
+title: "PCA for missing data (Iterative SVD)"
+version: "1.0"
+date-released: 2026-03-28
+authors:
+  - family-names: "Gómez-Sánchez"
+    given-names: "Adrián"
+repository-code: "https://github.com/LovelaceSquare/i-svd"
+url: "https://lovelacesquare.org/the-square/codes/pca-for-missing-data-iterative-svd"
+license: MIT
+keywords:
+  - chemometrics
+  - matlab
+  - feature-selection
+  - data-exploration
+  - missing-data
+  - iterative-svd
+  - pca-imputation
+  - data-imputation
